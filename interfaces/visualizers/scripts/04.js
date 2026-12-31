@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', function() {
 })
 
 function getItunesData(artist, track_name){
-    var baseSearchString = 'http://itunes.apple.com/search'
+    var baseSearchString = 'https://itunes.apple.com/search'
 
     var tracks = [];
     tracks.length = 0;

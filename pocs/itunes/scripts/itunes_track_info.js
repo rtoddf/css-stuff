@@ -1,4 +1,4 @@
-var baseSearchString = 'http://itunes.apple.com/search';
+var baseSearchString = 'https://itunes.apple.com/search';
 
 document.querySelector('#button').addEventListener('click', function () {
   var track_name = document.querySelector('#track_name').value;
