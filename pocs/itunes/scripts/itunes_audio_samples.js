@@ -1,4 +1,4 @@
-var baseSearchString = 'http://itunes.apple.com/search'
+var baseSearchString = 'https://itunes.apple.com/search'
 
 var artist,
     track_name
